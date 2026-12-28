@@ -2,14 +2,17 @@
 
 # DaSi Games
 
-Raccolta di party game, giochi di parole e classici da tavolo per Android, in italiano. Si gioca tutti su un telefono solo oppure ognuno con il proprio, collegati alla stessa rete Wi-Fi.
+Raccolta di party game, giochi di parole e classici da tavolo per Android, in 8 lingue. Si gioca tutti su un telefono solo oppure ognuno con il proprio, collegati alla stessa rete Wi-Fi.
 
 **[Scarica l'ultima versione](https://github.com/DaSi-app/DaSi-Games-app/releases/latest)**
 
 - Nessun account, nessuna pubblicità, nessun server esterno: un telefono ospita la partita e gli altri si collegano.
 - Molti giochi si possono seguire anche dal browser di un PC sulla stessa rete.
+- **Lingue:** italiano, inglese, tedesco, spagnolo, francese, giapponese, cinese semplificato e arabo. All'inizio l'app segue la lingua del telefono; si cambia da **Impostazioni > Lingua**. Ognuno legge nella propria anche nella stessa partita.
 - Istruzioni dentro ogni gioco; in molti si aggiungono contenuti propri.
 - **Contenuti per adulti:** battute 18+, ironia e umorismo nero. Non adatta ai minori.
+
+*Party games for Android in English, German, Spanish, French, Japanese, Simplified Chinese, Arabic and Italian. Download the `.apk` from the link above; the language is under **Settings > Language**. Adult humour, 18+.*
 
 ## Requisiti
 
