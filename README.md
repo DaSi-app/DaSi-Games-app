@@ -8,6 +8,7 @@ Raccolta di party game, giochi di parole e classici da tavolo per Android, in 8 
 
 - Nessun account, nessuna pubblicità, nessun server esterno: un telefono ospita la partita e gli altri si collegano.
 - Molti giochi si possono seguire anche dal browser di un PC sulla stessa rete.
+- **Dalla 1.3 a Sintonia si gioca anche dal browser**, per esempio da un iPhone: basta un telefono Android che ospita la partita. Apri l'indirizzo mostrato nella stanza e scegli **Giocatore**. Gli altri giochi arriveranno.
 - **Lingue:** italiano, inglese, tedesco, spagnolo, francese, giapponese, cinese semplificato e arabo. All'inizio l'app segue la lingua del telefono; si cambia da **Impostazioni > Lingua**. Ognuno legge nella propria anche nella stessa partita.
 - Istruzioni dentro ogni gioco; in molti si aggiungono contenuti propri.
 - **Contenuti per adulti:** battute 18+, ironia e umorismo nero. Non adatta ai minori.
@@ -16,7 +17,7 @@ Raccolta di party game, giochi di parole e classici da tavolo per Android, in 8 
 
 ## Requisiti
 
-- Android 8.0 o successivo. Non esiste una versione per iPhone.
+- Android 8.0 o successivo. Non esiste un'app per iPhone: vedi sopra il gioco dal browser.
 - Per giocare su più telefoni: stesso Wi-Fi, e stessa versione dell'app su tutti. Le reti ospiti spesso isolano i dispositivi tra loro: in quel caso i telefoni non si trovano.
 - Internet serve solo per gli aggiornamenti, le proposte e Spotify in "Ce l'ho sulla lingua".
 
@@ -125,7 +126,7 @@ Per suggerire un gioco o segnalare un problema: tasto **Proposte e feedback** ne
 
 | Permesso | A cosa serve |
 |---|---|
-| Rete e Wi-Fi | Partite tra telefoni, pagina per il PC, ricerca degli aggiornamenti, invio delle proposte |
+| Rete e Wi-Fi | Partite tra telefoni, pagine per PC e browser, ricerca degli aggiornamenti, invio delle proposte |
 | Installazione di app | Solo per aggiornare questa app |
 | Accesso alle notifiche (facoltativo) | Solo per "Ce l'ho sulla lingua": leggere il brano in riproduzione |
 | Vibrazione | Effetti di gioco, disattivabili dalle Impostazioni |
