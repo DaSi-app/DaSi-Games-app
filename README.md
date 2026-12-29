@@ -7,8 +7,8 @@ Raccolta di party game, giochi di parole e classici da tavolo per Android, in 8 
 **[Scarica l'ultima versione](https://github.com/DaSi-app/DaSi-Games-app/releases/latest)**
 
 - Nessun account, nessuna pubblicità, nessun server esterno: un telefono ospita la partita e gli altri si collegano.
-- Molti giochi si possono seguire anche dal browser di un PC sulla stessa rete.
-- **Dalla 1.3 a Sintonia si gioca anche dal browser**, per esempio da un iPhone: basta un telefono Android che ospita la partita. Apri l'indirizzo mostrato nella stanza e scegli **Giocatore**. Gli altri giochi arriveranno.
+- Quasi tutti i giochi a più telefoni si possono seguire anche dal browser di un PC sulla stessa rete.
+- **Si gioca anche dal browser**, per esempio da un iPhone: basta un telefono Android che ospita la partita. Apri l'indirizzo mostrato nella stanza e scegli **Giocatore**. Vale per tutti i giochi con **+** nell'elenco, dalla versione 1.4 (Sintonia dalla 1.3).
 - **Lingue:** italiano, inglese, tedesco, spagnolo, francese, giapponese, cinese semplificato e arabo. All'inizio l'app segue la lingua del telefono; si cambia da **Impostazioni > Lingua**. Ognuno legge nella propria anche nella stessa partita.
 - Istruzioni dentro ogni gioco; in molti si aggiungono contenuti propri.
 - **Contenuti per adulti:** battute 18+, ironia e umorismo nero. Non adatta ai minori.
