@@ -1,0 +1,23 @@
+EwUmtXLFvAFnNE3dcibozksHpmiBe+VyU2De5mcFZaWiwyOYvILt1j8f4cTxWMIx+OvW4xlYxqaid7esrte7aMRWLCVIG6NzuDEdwWX92n0UqUmmJej5Kud2UbcDj2vaaSQvTJTX2oRxsUJTP7Hgs03XNS5pSTc3RWFom3+wJio1cbPLixohmfYMXGd3AcQj6xgNBBupZTo9DBb5gOnBCErZAVorecU5jjukkI43SPB8pP1oV6mSeypgja9DBkyxTn+1aubzlg0FMuKW4GOA7SFLBH7QFJcCGqnvVzDvOrtQOzS3KlvzpxaxfYyFtsJbUFr57wh3Ipmwrt3ecfRKAdb3xjoYzO6UVxm0MSv52KdvTUfsI5a5ryCobt+Ru+Kx3d9oilGPAIoFTuAT4kNNwYQ+8OlcgsxGybL1cNi7tYRymWo5t99Nb/EDFiLGuFph3/40Mxepqcyt8wVY6aklBjdImqH0fAxoVDLoCdqMomZZ3C3+xVLNO9FxTmMXfh44lzscvP1QkPz5E23+71CL/OZX2DaXGtsF5NYyN0fQrJsP8c0TdqlxUC3XG743e5XXUUMC2NbRDFtlS9Fj4mEBAN74Iif1bJNYWkx/AqbVF7uaDyfWhoh0+p34Sa/e0DLPsIuZqQSgQcCgK8SVUcJU2Jgc4+d9osjlf//Dm5cnobs=
+{"formato":1,"numero":1798628668,"pacchetti":[
+{"id":"gioco-sudoku","v":1,"min":23,"scheda":{"titolo":"Sudoku","riga":"Schemi sempre nuovi, tre difficoltà","giocatori":"1 giocatore","sezione":"Tavolo, logica e carte"},"file":"gioco-sudoku-1.zip","byte":4900,"sha256":"71481c64d053f835dd878d0073738815a5628dc1012885aa367b6a7860951f5f"},
+{"id":"lingua-ar","v":1,"min":23,"file":"lingua-ar-1.zip","byte":250020,"sha256":"a5c7b7d0a13d6d2e340e8f8fd4f697ef6d700ee76aac95bb92e8ce198bf59917"},
+{"id":"lingua-de","v":1,"min":23,"file":"lingua-de-1.zip","byte":249960,"sha256":"0ace46a0b0a5109c74d0d345e8f04870d825ed12014416158689e16b1846fdf6"},
+{"id":"lingua-en","v":1,"min":23,"file":"lingua-en-1.zip","byte":240927,"sha256":"468eb4050bcbe5bd87c5d53510c76335f3c646c9945686abf9c35c399f5b6d26"},
+{"id":"lingua-es","v":1,"min":23,"file":"lingua-es-1.zip","byte":245846,"sha256":"908797ebf2646cd47e3ce17b4ef7278a03d1295f52d3853c32611a37ed8031fd"},
+{"id":"lingua-fr","v":1,"min":23,"file":"lingua-fr-1.zip","byte":249194,"sha256":"a0391fd584912b15f5fa63a540b2cbe422ce197944d602b7d36205744177b5be"},
+{"id":"lingua-ja","v":1,"min":23,"file":"lingua-ja-1.zip","byte":254109,"sha256":"7a8f390487b210521d36b2e1fc3c1f3cd994a290eeeee8aa6dba591798d91fd4"},
+{"id":"lingua-zh","v":1,"min":23,"file":"lingua-zh-1.zip","byte":248152,"sha256":"a3cc74008058f933a034de2903be1c94253e810439ffe3037d99d6ba8360ee22"},
+{"id":"testi-acquetorbide","v":1,"min":23,"file":"testi-acquetorbide-1.zip","byte":3223,"sha256":"6785a7e908e35f53fef9a72eef6cf9014e511abde7d5047d05aec3b715b850bc"},
+{"id":"testi-ascensore","v":1,"min":23,"file":"testi-ascensore-1.zip","byte":48547,"sha256":"3392e5cd4f6bcb3caf4028f5bffeb38d52d71348e2fab7358c1626ea0f64f0de"},
+{"id":"testi-blackout","v":1,"min":23,"file":"testi-blackout-1.zip","byte":1469,"sha256":"b2ee40472bfea345b3e5d29e97c833d368222469b6ceba146522d1a38d000493"},
+{"id":"testi-connessione","v":1,"min":23,"file":"testi-connessione-1.zip","byte":2095,"sha256":"10018afbdbe56a020f2891467cff3841b8e199396b1375c22b5762d3253f9369"},
+{"id":"testi-festa","v":1,"min":23,"file":"testi-festa-1.zip","byte":21408,"sha256":"d93c949e6bea6d7cfbad8ac43b3bef5b2609969ad8d78cd5bc2faa740e1fa068"},
+{"id":"testi-imbucato","v":1,"min":23,"file":"testi-imbucato-1.zip","byte":4781,"sha256":"e533aa15f11cc25a410e084c9707a36eebebb5349c257479ae94e4182cc58885"},
+{"id":"testi-infila","v":1,"min":23,"file":"testi-infila-1.zip","byte":7653,"sha256":"089d5818181fc710c98050b9ecbccda217a9efbf1befa754846b9a79bdb936f7"},
+{"id":"testi-mezzo","v":1,"min":23,"file":"testi-mezzo-1.zip","byte":1977,"sha256":"2f0cd87001db029515d2d6909968744aecae661d0e83973b94e62a12ce51b577"},
+{"id":"testi-nonno","v":1,"min":23,"file":"testi-nonno-1.zip","byte":4871,"sha256":"0e84813c212285bcdbad3d2a1e1567030731c268b1e21ed2bb0584d2e5e2d6cb"},
+{"id":"testi-quantobasta","v":1,"min":23,"file":"testi-quantobasta-1.zip","byte":5042,"sha256":"1a13742ccb3344370b484c68752b75c438de5433b5e4def1c2f74a0d222752e1"},
+{"id":"testi-sintonia","v":1,"min":23,"file":"testi-sintonia-1.zip","byte":4251,"sha256":"e02daac870a8d57d03f22fa64552fae40abd8628aa8ec3468ef32f6c45b3500b"},
+{"id":"testi-ufficio","v":1,"min":23,"file":"testi-ufficio-1.zip","byte":11742,"sha256":"1bd79a02713bf6d8efbedd0d106e5fc185ce64ae5756a67bf107f3a7801300e1"}
+]}
