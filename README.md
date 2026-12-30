@@ -9,17 +9,17 @@ Raccolta di party game, giochi di parole e classici da tavolo per Android, in 8 
 - Nessun account, nessuna pubblicità, nessun server esterno: un telefono ospita la partita e gli altri si collegano.
 - Quasi tutti i giochi a più telefoni si possono seguire anche dal browser di un PC sulla stessa rete.
 - **Si gioca anche dal browser**, per esempio da un iPhone: basta un telefono Android che ospita la partita. Apri l'indirizzo mostrato nella stanza e scegli **Giocatore**. Vale per tutti i giochi con **+** nell'elenco, dalla versione 1.4 (Sintonia dalla 1.3).
-- **Lingue:** italiano, inglese, tedesco, spagnolo, francese, giapponese, cinese semplificato e arabo. All'inizio l'app segue la lingua del telefono; si cambia da **Impostazioni > Lingua**. Ognuno legge nella propria anche nella stessa partita.
+- **Lingue:** italiano, inglese, tedesco, spagnolo, francese, giapponese, cinese semplificato e arabo. Nell'app c'è solo l'italiano: le altre si scaricano (circa 250 KB) quando le scegli in **Impostazioni > Lingua**. Ognuno legge nella propria anche nella stessa partita.
 - Istruzioni dentro ogni gioco; in molti si aggiungono contenuti propri.
 - **Contenuti per adulti:** battute 18+, ironia e umorismo nero. Non adatta ai minori.
 
-*Party games for Android in English, German, Spanish, French, Japanese, Simplified Chinese, Arabic and Italian. Download the `.apk` from the link above; the language is under **Settings > Language**. Adult humour, 18+.*
+*Party games for Android in English, German, Spanish, French, Japanese, Simplified Chinese, Arabic and Italian. Download the `.apk` from the link above. The app starts in Italian: tap your language on the first screen, or choose it under **Impostazioni > Lingua · Language** (small download). Adult humour, 18+.*
 
 ## Requisiti
 
 - Android 8.0 o successivo. Non esiste un'app per iPhone: vedi sopra il gioco dal browser.
 - Per giocare su più telefoni: stesso Wi-Fi, e stessa versione dell'app su tutti. Le reti ospiti spesso isolano i dispositivi tra loro: in quel caso i telefoni non si trovano.
-- Internet serve solo per gli aggiornamenti, le proposte e Spotify in "Ce l'ho sulla lingua".
+- Internet serve solo per gli aggiornamenti, per scaricare lingue e giochi segnati "Da scaricare", per le proposte e per Spotify in "Ce l'ho sulla lingua".
 
 ## Installazione
 
@@ -42,8 +42,15 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 - La prima volta serve un permesso: tocca **Aggiorna** nella schermata principale e attiva "Consenti da questa origine".
 - Da Android 12 le versioni successive si installano di norma quando esci dall'app, senza domande. Se il telefono chiede conferma, basta toccare **Aggiorna**.
 - L'installazione non parte mai durante una partita e conserva impostazioni e contenuti personalizzati.
+- Dalla 1.5 parole, domande, carte, lingue e giochi scaricati si aggiornano da soli senza reinstallare l'app. Le novità valgono dalla partita successiva.
 - Si disattiva da **Impostazioni > Aggiornamenti automatici**.
 - Chi ha la 0.16 o una versione precedente deve installare a mano una volta sola.
+
+## Giochi e lingue da scaricare
+
+- I giochi segnati "Da scaricare" nell'elenco si aprono dopo un breve download, poi funzionano anche senza Internet. Per ora è solo Sudoku.
+- **Impostazioni > Memoria > Svuota memoria** cancella i giochi scaricati e le lingue che non usi. Preferiti e contenuti scritti da voi restano.
+- Ogni file scaricato è controllato con la firma dell'app: se è incompleto o modificato non si usa e resta la versione precedente.
 
 ## Giochi
 
@@ -105,7 +112,7 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 | Mulino | Tre in fila e ne togli una | 2 | 1, + |
 | Quattro in Fila | Fai cadere i gettoni e allineane quattro | 2 | 1, + |
 | Tris in Fumo | Il tris in cui le pedine svaniscono | 2 | 1, + |
-| Sudoku | Schemi sempre nuovi, tre difficoltà | 1 | 1 |
+| Sudoku (da scaricare) | Schemi sempre nuovi, tre difficoltà | 1 | 1 |
 | Solitario | Il classico a sette colonne | 1 | 1 |
 | Spider | Otto scale da completare | 1 | 1 |
 | Maggiore o Minore | Indovina la prossima carta | 1 o più | 1 |
@@ -131,7 +138,7 @@ Per suggerire un gioco o segnalare un problema: tasto **Proposte e feedback** ne
 | Accesso alle notifiche (facoltativo) | Solo per "Ce l'ho sulla lingua": leggere il brano in riproduzione |
 | Vibrazione | Effetti di gioco, disattivabili dalle Impostazioni |
 
-L'app non raccoglie dati personali. I messaggi di **Proposte e feedback** partono solo quando si preme Invia e passano da uno script Google. Per cercare gli aggiornamenti contatta GitHub, che come ogni sito vede l'indirizzo IP.
+L'app non raccoglie dati personali. I messaggi di **Proposte e feedback** partono solo quando si preme Invia e passano da uno script Google. Per cercare gli aggiornamenti e scaricare lingue e giochi contatta GitHub, che come ogni sito vede l'indirizzo IP.
 
 ## Verifica del file
 
@@ -141,4 +148,4 @@ Tutte le versioni hanno la stessa firma. Impronta SHA-256 del certificato:
 e5db5ffc6e830d36e0bdc4dbf8e238b565640c173e07e8aa9c1b6b5252670664
 ```
 
-Qui si trovano solo l'app compilata e le istruzioni, non il codice sorgente.
+Qui si trovano solo l'app compilata, le istruzioni e, nella cartella `pacchetti`, i file che l'app scarica da sola: non vanno aperti a mano. Il codice sorgente dell'app non c'è.
