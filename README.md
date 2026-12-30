@@ -48,7 +48,7 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 
 ## Giochi e lingue da scaricare
 
-- I giochi segnati "Da scaricare" nell'elenco si aprono dopo un breve download, poi funzionano anche senza Internet. Per ora è solo Sudoku.
+- I giochi segnati "Da scaricare" nell'elenco si aprono dopo un breve download, poi funzionano anche senza Internet. Sono i 15 giochi solo per un telefono, meno di 200 KB in tutto: **Scarica tutti i giochi**, in cima all'elenco, li prende in una volta. Chi aggiorna l'app li riceve in automatico.
 - **Impostazioni > Memoria > Svuota memoria** cancella i giochi scaricati e le lingue che non usi. Preferiti e contenuti scritti da voi restano.
 - Ogni file scaricato è controllato con la firma dell'app: se è incompleto o modificato non si usa e resta la versione precedente.
 
@@ -84,9 +84,9 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 | Sintonia | Un indizio, due estremi, un bersaglio nascosto | 2-12 | + |
 | Podio fra Amici | Dove ti metterà il giudice? | 3-10 | + |
 | Di Male in Peggio | Cinque sventure da mettere in fila | 2-10 | + |
-| Non ho mai | Confessioni a dita alzate | 3 o più | 1 |
-| Foca Ammaestrata | Solo sì e no per farle fare la mossa giusta | 2-12 | 1 |
-| Fortunatamente, sfortunatamente | Una storia che cambia verso a ogni frase | 2-12 | 1 |
+| Non ho mai (da scaricare) | Confessioni a dita alzate | 3 o più | 1 |
+| Foca Ammaestrata (da scaricare) | Solo sì e no per farle fare la mossa giusta | 2-12 | 1 |
+| Fortunatamente, sfortunatamente (da scaricare) | Una storia che cambia verso a ogni frase | 2-12 | 1 |
 
 ### Parole, quiz e musica
 | Gioco | In breve | Giocatori | Telefoni |
@@ -95,14 +95,14 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 | Ce l'ho sulla lingua | Una canzone a caso, cinque indizi (serve Spotify) | 2-10 | 1, + |
 | Nomi, cose e città | Una lettera, tante categorie | 2-10 | + |
 | Scippo | Rispondi al quiz, o soffia i punti a chi sbaglia | 2-10 | + |
-| Al Volo! | Afferra il telefono e canta la parola | 2-12 | 1 |
-| Continua Tu | Titolo e artista: il resto lo canti tu | 2-12 | 1 |
-| Lingua Legata | Fai indovinare senza le parole proibite | 4 o più | 1 |
-| Alfabeto Lampo | Ogni lettera si usa una volta sola | 2-12 | 1 |
-| Ultima Lettera | Una lettera a testa: chi completa la parola vince | 2-8 | 1 |
-| Lettera Pazza | Una lettera, una regola, un argomento | 2-12 | 1 |
-| Chi Ho in Fronte | Domande da sì o no per scoprire chi sei | 2-12 | 1 |
-| Mimo | Gesti sì, parole no | 4 o più | 1 |
+| Al Volo! (da scaricare) | Afferra il telefono e canta la parola | 2-12 | 1 |
+| Continua Tu (da scaricare) | Titolo e artista: il resto lo canti tu | 2-12 | 1 |
+| Lingua Legata (da scaricare) | Fai indovinare senza le parole proibite | 4 o più | 1 |
+| Alfabeto Lampo (da scaricare) | Ogni lettera si usa una volta sola | 2-12 | 1 |
+| Ultima Lettera (da scaricare) | Una lettera a testa: chi completa la parola vince | 2-8 | 1 |
+| Lettera Pazza (da scaricare) | Una lettera, una regola, un argomento | 2-12 | 1 |
+| Chi Ho in Fronte (da scaricare) | Domande da sì o no per scoprire chi sei | 2-12 | 1 |
+| Mimo (da scaricare) | Gesti sì, parole no | 4 o più | 1 |
 | Una Lettera a Testa | Ognuno regala una lettera, le doppie si annullano | 3-10 | 1, + |
 
 ### Tavolo, logica e carte
@@ -113,9 +113,9 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 | Quattro in Fila | Fai cadere i gettoni e allineane quattro | 2 | 1, + |
 | Tris in Fumo | Il tris in cui le pedine svaniscono | 2 | 1, + |
 | Sudoku (da scaricare) | Schemi sempre nuovi, tre difficoltà | 1 | 1 |
-| Solitario | Il classico a sette colonne | 1 | 1 |
-| Spider | Otto scale da completare | 1 | 1 |
-| Maggiore o Minore | Indovina la prossima carta | 1 o più | 1 |
+| Solitario (da scaricare) | Il classico a sette colonne | 1 | 1 |
+| Spider (da scaricare) | Otto scale da completare | 1 | 1 |
+| Maggiore o Minore (da scaricare) | Indovina la prossima carta | 1 o più | 1 |
 
 ## Se hai già la 0.17 o la 1.0
 
