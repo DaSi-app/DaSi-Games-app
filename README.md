@@ -9,9 +9,9 @@ Raccolta di party game, giochi di parole e classici da tavolo per Android, in 8 
 - Nessun account, nessuna pubblicità, nessun server esterno: un telefono ospita la partita e gli altri si collegano.
 - Quasi tutti i giochi a più telefoni si possono seguire anche dal browser di un PC sulla stessa rete.
 - **Si gioca anche dal browser**, per esempio da un iPhone: basta un telefono Android che ospita la partita. Apri l'indirizzo mostrato nella stanza e scegli **Giocatore**. Vale per tutti i giochi con **+** nell'elenco, dalla versione 1.4 (Sintonia dalla 1.3).
-- **Lingue:** italiano, inglese, tedesco, spagnolo, francese, giapponese, cinese semplificato e arabo. Nell'app c'è solo l'italiano: le altre si scaricano (circa 250 KB) quando le scegli in **Impostazioni > Lingua**. Ognuno legge nella propria anche nella stessa partita.
+- **Lingue:** italiano, inglese, tedesco, spagnolo, francese, giapponese, cinese semplificato e arabo. Nell'app c'è solo l'italiano: le altre si scaricano (circa 700 KB) quando le scegli in **Impostazioni > Lingua**. Ognuno legge nella propria anche nella stessa partita.
 - Istruzioni dentro ogni gioco; in molti si aggiungono contenuti propri.
-- **Contenuti per adulti:** battute 18+, ironia e umorismo nero. Non adatta ai minori.
+- **Contenuti per adulti:** battute 18+, ironia e umorismo nero, spenti all'inizio: li accende chi ospita, prima di iniziare. Non adatta ai minori.
 
 *Party games for Android in English, German, Spanish, French, Japanese, Simplified Chinese, Arabic and Italian. Download the `.apk` from the link above. The app starts in Italian: tap your language on the first screen, or choose it under **Impostazioni > Lingua · Language** (small download). Adult humour, 18+.*
 
